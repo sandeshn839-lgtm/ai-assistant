@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "language": {
+      "value": "Nepali",
+      "updated": "2026-12-20"
+    },
+    "name": {
+      "value": "Sandesh Nepane",
+      "updated": "2026-12-20"
+    },
+    "country": {
+      "value": "Nepal",
+      "updated": "2026-12-20"
+    },
+    "education_level": {
+      "value": "Class 10",
+      "updated": "2026-12-20"
+    }
+  },
+  "preferences": {
+    "assistant_style_preference": {
+      "value": "same features as HEXA",
+      "updated": "2026-12-20"
+    }
+  },
+  "projects": {
+    "creation_age": {
+      "value": "15",
+      "updated": "2026-12-20"
+    }
+  },
+  "relationships": {},
+  "wishes": {},
+  "notes": {},
+  "sessions": [
+    {
+      "date": "2026-12-20",
+      "summary": "प्रयोगकर्ताले नेपालीमा कुराकानी सुरु गरेर नेपालको प्रधानमन्त्रीको बारेमा सोधपुछ गरे। त्यसपछि, उनले गुगल क्रोममा युट्युब खोलेर विशिष्ट गीत बजाउन अनुरोध गरे, तर प्राविधिक समस्याका कारण त्यो प्रक्रियामा HEXA ले सहयोग गर्न असमर्थ भयो र अन्तमा कुराकानी हिन्दीमा मोडियो।",
+      "language": "Nepali"
+    }
+  ]
+}
